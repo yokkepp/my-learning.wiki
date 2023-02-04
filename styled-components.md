@@ -5,7 +5,7 @@ css in javascriptの一つであり、componentごとにstyleを設定するこ�
 ## 使用方法
 1. Reactのプロジェクトを作成する
 ```
-$ create react-app project_name
+$ npx create-react-app project_name
 ```
 
 2. ディレクトリを移動する
